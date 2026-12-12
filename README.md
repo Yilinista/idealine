@@ -129,7 +129,8 @@ idealine claim "Compute-optimal models should scale data and parameters equally"
 
 ## Feedback
 
-I am looking for the first users. Try a term you care about and
+Launched on X on 2026-11-17 ([the post](https://x.com/fairyyy999/status/2122762424205885481); where and what was posted: [LAUNCH.md](LAUNCH.md)).
+Try a term you care about and
 [leave feedback](https://github.com/Yilinista/idealine/issues/new?template=feedback.yml) (a short form): what was useful, what was
 wrong, which term you want next. Changes made from feedback are logged in [FEEDBACK.md](FEEDBACK.md).
 
