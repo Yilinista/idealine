@@ -26,7 +26,7 @@
   };
 
   const MAX_OUTPUT = 16000;
-  const SITE_URL = 'https://yilinista.github.io/idealine/';
+  const SITE_URL = 'https://idealine.yilinye.com/';
 
   async function readError(resp) {
     let detail = '';

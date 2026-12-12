@@ -9,7 +9,7 @@
   const KINDS = ['ancestor', 'origin', 'coined', 'popularized', 'redefined', 'applied', 'critique'];
   const NS = 'http://www.w3.org/2000/svg';
   const ISSUES = 'https://github.com/Yilinista/idealine/issues/new';
-  const SITE = 'https://yilinista.github.io/idealine/';
+  const SITE = 'https://idealine.yilinye.com/';
   // Categorical colours for the evidence lane and the sense mix; grey = unknown/unclear.
   const PALETTE = ['#4c6ef5', '#e8590c', '#2b8a3e', '#ae3ec9', '#c92a2a', '#1098ad', '#f59f00', '#5c7cfa'];
   const GREY = '#adb5bd', OTHER = '#868e96';

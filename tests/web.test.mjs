@@ -789,7 +789,7 @@ test('scope notes escape OpenAlex titles and link the narrower search on the sit
   const notes = TL.scopeNotes(D, TL.LABELS_EN);
   assert.equal(notes.length, 3);
   assert.match(notes[0], /^Cursor is software, started 2023-01: .* <a href="https:\/\/www\.wikidata\.org\/wiki\/Q2"/);
-  assert.match(notes[1], /href="https:\/\/yilinista\.github\.io\/idealine\/\?term=Cursor&amp;since=2022">Show only papers from 2022 on</);
+  assert.match(notes[1], /href="https:\/\/idealine\.yilinye\.com\/\?term=Cursor&amp;since=2022">Show only papers from 2022 on</);
   assert.ok(!notes[2].includes('<img') && notes[2].includes('&lt;img') && !notes[2].includes('javascript:'));
   const zh = Object.assign({}, TL.LABELS_EN, I.T.zh);
   assert.match(TL.scopeNotes({ term: 'OpenAI', entity: D.entity, hiddenBefore: { n: 10, year: 2015, named: true } }, zh)[1], /^已排除 10 篇标注在 2015 年之前的论文/);
@@ -821,7 +821,7 @@ test('scope notes: hidden years can be brought back, and reruns keep aliases and
     hiddenBefore: { n: 10, year: 2015, named: true } };
   const n = TL.scopeNotes(D, TL.LABELS_EN)[1];
   assert.match(n, /^Left out: 10 papers dated before 2015, well before OpenAI existed \(2015-12-08\)/);
-  assert.match(n, /href="https:\/\/yilinista\.github\.io\/idealine\/\?term=OpenAI&amp;alias=Open%20AI&amp;meaning=the%20company&amp;since=all">Show all years</);
+  assert.match(n, /href="https:\/\/idealine\.yilinye\.com\/\?term=OpenAI&amp;alias=Open%20AI&amp;meaning=the%20company&amp;since=all">Show all years</);
 });
 
 test('citesLater: a pre-onset record copyrighted years later, within the active period of the term, is misdated', async () => {

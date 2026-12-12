@@ -9,7 +9,7 @@ sample and copy a passage with its source. The evidence comes
 before the optional model interpretation; this is a reading aid, not a complete
 history or a claim about who coined the term.
 
-**[Open idealine →](https://yilinista.github.io/idealine/)**
+**[Open idealine →](https://idealine.yilinye.com/)**
 
 ## Use it in the browser
 

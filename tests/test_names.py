@@ -177,7 +177,7 @@ def test_site_csp_allows_every_host_the_browser_code_calls():
         text = (root / "src" / "idealine" / "web" / f).read_text(encoding="utf-8")
         hosts |= set(re.findall(r"'(https://[a-z0-9.-]+)(?:/[^']*)?'", text))
     # Links only (opened by the visitor, never fetched): key pages, the repo, the site.
-    hosts -= {"https://github.com", "https://yilinista.github.io", "https://doi.org", "https://openalex.org",
+    hosts -= {"https://github.com", "https://idealine.yilinye.com", "https://doi.org", "https://openalex.org",
               "https://aistudio.google.com", "https://console.anthropic.com", "https://platform.openai.com"}
     missing = sorted(h for h in hosts if h not in connect)
     assert not missing, missing

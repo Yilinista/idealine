@@ -10,7 +10,7 @@ from importlib import resources
 from .term import TermTimeline, scope_lines
 
 REPO_URL = "https://github.com/Yilinista/idealine"
-SITE_URL = "https://yilinista.github.io/idealine/"
+SITE_URL = "https://idealine.yilinye.com/"
 
 
 def to_data(t: TermTimeline) -> dict:
